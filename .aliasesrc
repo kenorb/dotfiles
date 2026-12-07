@@ -30,6 +30,7 @@ alias zipcat="unzip -p"
 
 ### ZStandard (zstd).
 
+alias pzscat="pzstd -cd -p4"
 alias tar-lz4="tar -I lz4"
 alias tar-zs-rm="tar -cv --remove-files --zstd -f"
 alias tar-zs="tar -cv --zstd -f"
@@ -324,7 +325,7 @@ alias jenkins-lint="ssh jenkins-cli declarative-linter < ./Jenkinsfile"
 # youtube-dl/yt-dlp (if available)
 alias youtube-dl='youtube-dl -vci -R5 -f "bv+ba" --write-description --write-info-json --all-subs --write-thumbnail --add-metadata'
 alias yt-dlp='yt-dlp -vci -R5 -f "bv+ba" --write-description --write-info-json --all-subs --write-thumbnail --add-metadata'
-alias yt-dlp-all='yt-dlp -vci -R5 -f "bv+ba" --retry-sleep 1 --write-description --write-info-json --all-subs --convert-subs srt --sleep-subtitles 10 --sub-format txt --write-auto-subs --write-subs --write-thumbnail --add-metadata --get-comments'
+alias yt-dlp-all='yt-dlp -vci -R5 -f "bv*+ba/b" --retry-sleep 1 --write-description --write-info-json --all-subs --convert-subs srt --sleep-subtitles 10 --sub-format txt --write-auto-subs --write-subs --write-thumbnail --add-metadata --get-comments'
 
 ## Misc
 alias randomize='fold -w1 | shuf | tr -d "\n"'
