@@ -101,6 +101,7 @@ apt:
     - squashfs-tools  # Compressed read-only file system for Linux
     - smartmontools
     - telegram-cli
+    - tesseract-ocr
     - testdisk
     - time
     - tmux
