@@ -16,6 +16,7 @@ apt:
     - cargo
     - cifs-utils  # The SMB/CIFS protocol for cross-platform file sharing.
     - cmake
+    - conntrack
     - coreutils
     - cpuid
     - curl
