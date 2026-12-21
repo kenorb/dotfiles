@@ -43,6 +43,7 @@ apt:
     - htop
     - inetutils-traceroute
     - iotop
+    - irqbalance
     - john
     - libb2-dev  # Portable implementation of BLAKE2.
     - libboost-all-dev  # Complete Boost C++ Libraries.
