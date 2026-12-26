@@ -43,6 +43,7 @@ apt:
     - htop
     - inetutils-traceroute
     - iotop
+    - iputils-arping
     - irqbalance
     - john
     - libb2-dev  # Portable implementation of BLAKE2.
