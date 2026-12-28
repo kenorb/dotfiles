@@ -10,11 +10,14 @@ apt:
     - aria2
     - athena-jot  # Print sequential or random data.
     - base58
+    - binutils
+    - binwalk
     - btrfs-progs
     - build-essential
     - ccache  # Compiler cache for fast recompilation of C/C++ code. Recommended for llama.
     - cargo
     - cifs-utils  # The SMB/CIFS protocol for cross-platform file sharing.
+    - clamav
     - cmake
     - conntrack
     - coreutils
@@ -41,6 +44,7 @@ apt:
     - gzip
     - hashcat
     - htop
+    - icoutils
     - inetutils-traceroute
     - iotop
     - iputils-arping
@@ -53,6 +57,7 @@ apt:
     - libgoogle-perftools-dev  # TBC (used by bitcoin)
     - libhyperscan-dev
     - libicu-dev
+    - libimage-exiftool-perl
     - libleveldb-dev  # Fast key-value storage library (development files).
     - libnccl-dev  # NVIDIA Collective Communication Library (NCCL) Development Files. Recommended for llama.
     - libnccl2  # Library of standard collective communication routines for GPUs. Recommended for llama.
@@ -81,14 +86,18 @@ apt:
     - nvitop
     - nvme-cli
     - nvtop
+    - osslsigncode
     - p7zip
+    - p7zip-full
     - parallel
     - pavucontrol  # PulseAudio Volume Control (pavucontrol) for the PulseAudio sound server.
+    - pev
     - pipenv
     - plocate  # locate, updatedb
     - poppler-utils
     - pre-commit
     - python3-pip
+    - python3-venv
     - pv
     - rclone
     - rename
@@ -103,6 +112,7 @@ apt:
     - sqlite3
     - squashfs-tools  # Compressed read-only file system for Linux
     - smartmontools
+    - tcpdump
     - telegram-cli
     - tesseract-ocr
     - testdisk
@@ -110,13 +120,16 @@ apt:
     - tmux
     - transmission
     - tree
+    - tshark
     - ugrep
     - unrar
     - unzip
+    - upx-ucl
     - vim
     - vlc
     - vmtouch  # the Virtual Memory Toucher. It can discover which files the OS is caching.
     - wget
+    - yara
     - zbar-tools
     - zstd
   releases:
